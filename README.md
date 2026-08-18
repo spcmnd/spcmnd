@@ -23,7 +23,7 @@ Here are some ideas to get you started:
 ## What I'm into
 
 - Software engineering
-- Integrating LLMs advantages in my software development workflow
+- AI agentic coding
 - Code quality
 - Linux & self-hosting
 - Security topics
