@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 - 💬 Software engineering is my daily job for more than 10 years. I like solving problems and give to end users the best solution possible.
 - 🔭 Currently working on [heyv](https://github.com/spcmnd/heyv) and on a health private project.
-- 🌱 Everyday learner.
+- 🌱 Everyday learner. Currently learning : Java.
 - 📫 Reach me there: spacemind.dev@gmail.com
 
 ## What I'm into
